@@ -1,0 +1,187 @@
+/* VOICE everyday-professional: a data scientist's calling card
+   IDEA a data pipeline: raw source flowing station by station to a deployed model
+   PICTURE a chart cover on each project
+   COLOUR deep slate sidebar, white page, signal red accent, slate blue links, pale blue-grey panels
+   TYPE Source Serif 4 for names and headings, Inter for text
+   LAYOUT laptop: 300px sidebar + reading column; phone: sidebar becomes a top band */
+
+/* ---------- Colours and fonts (change these to restyle the whole site) ---------- */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#10191e);
+  --ink:light-dark(#121212,#e8edf0);
+  --muted:light-dark(#4a5560,#a7b4bd);
+  --rule:light-dark(#d9e2e7,#26363f);
+  --panel:light-dark(#e3ecf0,#17252c);
+  --fill:light-dark(#fff1b8,#4a3f12);
+  --accent:#e3120b;
+  --slate:light-dark(#2e6f8e,#7dbbd8);
+  --side:#16394a;
+  --side-deep:#0f2b38;
+  --side-ink:#eef4f7;
+  --side-muted:#b4c8d2;
+  --serif:"Source Serif 4",Georgia,serif;
+  --sans:"Source Serif 4",Georgia,serif;
+  --display:"Playfair Display",Georgia,serif;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
+/* ---------- Basics ---------- */
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--slate)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-.01em;margin:0}
+.fullname{font-family:var(--display)}
+p{margin:0 0 12px}
+:focus-visible{outline:3px solid #7dbbd8;outline-offset:2px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:#fff;color:#121212;padding:8px 12px;z-index:9}
+mark.fill{background:var(--fill);color:inherit;padding:0 4px;border-radius:3px}
+
+/* ---------- Shared buttons and icons ---------- */
+.buttons{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid rgba(255,255,255,.35);border-radius:6px;color:var(--side-ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.icons{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.icons a{display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.25);border-radius:8px;color:var(--side-ink)}
+.icons a:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.icons svg{width:20px;height:20px}
+
+/* ---------- Home page ---------- */
+.home{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;background:var(--side) url("../images/background.jpeg") center/cover no-repeat;color:var(--side-ink)}
+.intro{width:100%;max-width:640px;padding:clamp(32px,6vw,88px) 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;grid-column:1;grid-row:1}
+.home,.about{touch-action:pan-y}
+.swipe{position:absolute;right:max(3vw,16px);top:50%;transform:translateY(-50%);padding:0;border:0;background:none;cursor:pointer;border-radius:12px;mix-blend-mode:screen}
+.swipe img{width:clamp(64px,7vw,104px);height:auto;filter:brightness(1.15) contrast(3) invert(1);opacity:.7;animation:pulse 2.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.15}50%{opacity:.85}}
+.swipe:hover img,.swipe:focus-visible img{animation:none;opacity:1}
+.swipe:focus-visible{outline:2px solid var(--side-ink);outline-offset:4px}
+.about{position:fixed;top:0;right:0;bottom:0;z-index:10;width:calc(100% - 300px);overflow-y:auto;background:var(--side-deep);color:var(--side-ink);border-left:3px solid #295676;box-shadow:-24px 0 48px rgba(0,0,0,calc(.35 * var(--p)));transform:translateX(calc((1 - var(--p)) * 100%))}
+.about-in{padding:clamp(56px,10vh,96px) clamp(24px,5vw,48px) 40px;display:flex;flex-direction:column;gap:16px;max-width:760px}
+.about h2{font-size:clamp(28px,3.5vw,36px)}
+.about p{margin:0;font-size:16px;color:var(--side-muted)}
+.about-pic{margin:4px 0 0}
+.about-pic img{display:block;width:220px;height:auto;border-radius:10px}
+.about-pic figcaption{margin-top:8px;font-size:13px;font-style:italic;color:var(--side-muted)}
+.about .about-hint{margin-top:12px;font-size:13px;opacity:.7}
+.about-close{position:absolute;top:16px;right:16px;width:44px;height:44px;border:1px solid rgba(255,255,255,.25);border-radius:8px;background:none;color:var(--side-ink);font-size:26px;line-height:1;cursor:pointer}
+.about-close:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.no-select{user-select:none;-webkit-user-select:none}
+.intro .buttons,.intro .icons{justify-content:center}
+.intro .buttons{margin-top:24px;padding-top:26px;border-top:3px solid #295676;width:100%;max-width:360px}
+.intro .avatar{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:50% 45%;border:3px solid rgba(255,255,255,.25)}
+.intro h1{font-size:clamp(28px,3.5vw,38px)}
+.lede{margin:0;max-width:34em;font-size:14px;color:var(--side-muted)}
+/* About me: --p goes from 0 (closed) to 1 (open) and follows your drag. The panel and your info both move with it. */
+body{--p:0}
+.swipe{opacity:calc(1 - var(--p))}
+.about-open .swipe{pointer-events:none}
+@media (min-width:861px){
+  .home{grid-template-columns:calc(100% - (100% - 300px) * var(--p)) minmax(0,1fr)}
+  .intro{gap:calc(18px - 4px * var(--p))}
+  .intro .avatar{width:calc(160px - 44px * var(--p));height:calc(160px - 44px * var(--p))}
+  .intro h1{font-size:calc(clamp(28px,3.5vw,38px) * (1 - var(--p)) + 28px * var(--p))}
+  .intro .buttons{margin-top:calc(24px - 12px * var(--p));padding-top:calc(26px - 6px * var(--p))}
+}
+
+/* ---------- Inner pages: sidebar + content ---------- */
+.page{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100svh}
+.side{background:var(--side) url("../images/background.jpeg") center/cover no-repeat fixed;color:var(--side-ink)}
+.side-in{position:sticky;top:0;min-height:100svh;padding:32px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px}
+.side .avatar{width:116px;height:116px;border-radius:50%;object-fit:cover;object-position:50% 45%;border:3px solid rgba(255,255,255,.25)}
+.side .name{margin:0;font-family:var(--display);font-size:28px;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.side .tag{margin:0;font-size:14px;color:var(--side-muted)}
+.side .buttons,.side .icons{justify-content:center}
+.side .buttons{margin-top:12px;padding-top:20px;border-top:3px solid #295676;width:100%}
+.content{padding:clamp(28px,4vw,56px) max(4vw,20px);max-width:940px}
+.content>h1{font-size:clamp(34px,4vw,48px)}
+.sample{font-size:14px;color:var(--muted);background:var(--panel);padding:10px 14px;border-radius:6px;margin:18px 0 8px}
+section{margin-top:40px}
+section>h2{font-size:26px;padding-bottom:8px;border-bottom:1px solid var(--rule);margin-bottom:20px}
+
+/* ---------- Resume ---------- */
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.contact{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px;font-size:15px;color:var(--muted)}
+.subtitle{margin:6px 0 0;font-size:18px;color:var(--slate);font-weight:600}
+.entry{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;margin-bottom:28px}
+.when{font-size:14px;color:var(--muted);padding-top:3px}
+.entry h3{font-family:var(--sans);font-size:18px;letter-spacing:0}
+.org{margin:2px 0 8px;font-size:15px;font-weight:600;color:var(--slate)}
+.entry ul{margin:0;padding-left:20px}
+.entry li{margin-bottom:4px}
+.skills{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px 18px;margin:0}
+.skills dt{font-weight:600}
+.skills dd{margin:0;color:var(--muted)}
+
+/* ---------- Projects ---------- */
+.project{border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin-top:28px}
+.cover{background:var(--side-deep);aspect-ratio:21/9}
+.cover img{width:100%;height:100%;object-fit:cover}
+.pbody{padding:24px clamp(18px,3vw,32px) 28px}
+.phead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.phead h2{font-size:28px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.tags li{font-size:13px;background:var(--panel);padding:2px 10px;border-radius:99px}
+.summary{font-weight:600;font-size:17px;margin:14px 0 18px}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+.pbody h3{font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:0;margin:14px 0 6px}
+.pbody ul{margin:0;padding-left:20px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:4px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--rule)}
+th{background:var(--panel);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.lbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--rule);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.lbtn:hover{border-color:var(--slate)}
+.lbtn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.lbtn svg{width:18px;height:18px}
+.next{margin-top:28px;border:2px dashed var(--rule);border-radius:10px;padding:24px clamp(18px,3vw,32px)}
+.next h2{font-size:22px;margin-bottom:8px}
+.next ul{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+
+/* ---------- Yelp demo (inside its project box): dropdown, star bars, summary ---------- */
+.demo{margin-top:24px;padding-top:10px;border-top:1px solid var(--rule)}
+.demo select{width:100%;max-width:520px;min-height:44px;padding:0 12px;border:1px solid var(--muted);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.demo .rname{margin:20px 0 0;font-size:20px}
+.demo .rname span{font-size:15px;color:var(--muted);margin-left:6px}
+.demo .stars{list-style:none;margin:0;padding:0;max-width:560px}
+.stars li{display:grid;grid-template-columns:56px minmax(0,1fr) 56px;align-items:center;gap:12px;padding:4px 0;font-size:15px}
+.track{height:16px;border-radius:0 4px 4px 0;background:var(--panel)}
+.bar{display:block;height:100%;border-radius:0 4px 4px 0;background:var(--slate);transition:width .3s ease-out}
+.pct{text-align:right;font-variant-numeric:tabular-nums}
+.demo .note{margin:12px 0 0;font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+
+/* ---------- Tablet and phone ---------- */
+@media (max-width:860px){
+  .about{width:100%}
+  .page{grid-template-columns:minmax(0,1fr)}
+  .side-in{position:static;min-height:0;padding:24px 16px}
+  .side .avatar{width:84px;height:84px}
+}
+@media (max-width:600px){
+  .swipe{top:auto;bottom:16px;transform:none}
+  .entry{grid-template-columns:minmax(0,1fr);gap:2px}
+  .pgrid{grid-template-columns:minmax(0,1fr)}
+  .skills{grid-template-columns:minmax(0,1fr);gap:2px}
+  .skills dd{margin-bottom:10px}
+  table{font-size:13px}
+  th,td{padding:6px 6px}
+}
+
+
+/* ---------- Printing the resume ---------- */
+@media print{
+  .side,.sample,.skip{display:none !important}
+  .page{display:block}
+  body{background:#fff;color:#000;font-size:11pt}
+  .content{max-width:none;padding:0}
+  a{color:#000;text-decoration:none}
+  mark.fill{background:none}
+  section{margin-top:18px;break-inside:avoid-page}
+}

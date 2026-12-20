@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720">
+  <rect width="1680" height="720" fill="#0f2b38"/>
+  <g stroke="#ffffff" stroke-opacity=".08" stroke-width="2">
+    <line x1="120" y1="200" x2="1560" y2="200"/>
+    <line x1="120" y1="300" x2="1560" y2="300"/>
+    <line x1="120" y1="400" x2="1560" y2="400"/>
+    <line x1="120" y1="500" x2="1560" y2="500"/>
+  </g>
+  <line x1="120" y1="600" x2="1560" y2="600" stroke="#ffffff" stroke-opacity=".3" stroke-width="2"/>
+  <polygon fill="#e3120b" fill-opacity=".18"
+    points="1020,320 1080,297 1140,294 1200,266 1260,263 1320,235 1380,232 1440,204 1500,201 1560,173 1560,337 1500,349 1440,336 1380,348 1320,335 1260,347 1200,334 1140,346 1080,333 1020,340"/>
+  <line x1="1020" y1="140" x2="1020" y2="600" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" stroke-dasharray="10 10"/>
+  <polyline fill="none" stroke="#7dbbd8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"
+    points="120,520 180,500 240,510 300,470 360,480 420,445 480,455 540,420 600,430 660,395 720,405 780,370 840,380 900,350 960,355 1020,330"/>
+  <polyline fill="none" stroke="#ff5a4f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 16"
+    points="1020,330 1080,315 1140,320 1200,300 1260,305 1320,285 1380,290 1440,270 1500,275 1560,255"/>
+  <circle cx="1020" cy="330" r="12" fill="#0f2b38" stroke="#ffffff" stroke-width="5"/>
+</svg>

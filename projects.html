@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Roberto Roman</title>
+<meta name="description" content="Data science projects by Roberto Roman: pipelines, big data, machine learning and deployment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/></g></symbol>
+</svg>
+
+<div class="page">
+  <!-- ===== SIDEBAR (same on resume.html and projects.html: edit both) ===== -->
+  <aside class="side">
+    <div class="side-in">
+      <a href="index.html" aria-label="Home"><img class="avatar" src="images/leather%20jacket-scarf.jpg" alt=""></a>
+      <p class="name">Roberto Roman</p>
+      <p class="tag">Data analyst with an interest in ML engineering, turning data and AI into real products people actually use.</p>
+      <nav class="buttons" aria-label="Pages">
+        <a class="btn" href="resume.html">Resume</a>
+        <a class="btn on" href="projects.html" aria-current="page">Projects</a>
+      </nav>
+      <ul class="icons">
+        <li><a href="https://github.com/rcromanmendo" aria-label="GitHub"><svg><use href="#i-github"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/roberto-roman1" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a></li>
+        <li><a href="mailto:robertroman965@outlook.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main id="main" class="content">
+    <h1>Projects</h1>
+    <p style="margin-top:10px">Try each project here. The code and the details of how it was built are on GitHub.</p>
+    <!-- ============================================================
+         PROJECT START: to add a project, copy everything from here
+         down to "PROJECT END", paste it below, and change the text.
+         Leave out the "DEMO" part: it only belongs to the Yelp project.
+         ============================================================ -->
+    <article class="project">
+      <div class="pbody">
+        <div class="phead">
+          <h2>What are people saying?</h2>
+          <ul class="tags"><li>Python</li><li>PySpark</li><li>Claude API</li><li>JavaScript</li></ul>
+        </div>
+        <p class="summary">Spark works through millions of Yelp reviews to find what stands out about each restaurant, and Claude turns it into a short summary of what people like and complain about.</p>
+
+        <!-- DEMO START: the dropdown, chart and summary. Filled in by the script at the bottom of this page. -->
+        <div class="demo">
+          <h3><label for="restaurant">Try it: pick a restaurant</label></h3>
+          <select id="restaurant" disabled><option>Loading…</option></select>
+          <div id="result" aria-live="polite" hidden>
+            <p class="rname"><strong id="r-name"></strong> <span id="r-place"></span></p>
+            <h3>Share of reviews by star rating</h3>
+            <ul id="r-stars" class="stars"></ul>
+            <div class="pgrid">
+              <div>
+                <h3>What people like</h3>
+                <p id="r-likes"></p>
+              </div>
+              <div>
+                <h3>What people complain about</h3>
+                <p id="r-complaints"></p>
+              </div>
+            </div>
+          </div>
+          <p id="load-error" hidden>The summaries could not be loaded. Please refresh the page to try again.</p>
+          <p class="note">Summaries are AI-generated from Yelp reviews posted up to early 2022, so they may contain mistakes and may not describe the restaurant today. Data: Yelp Open Dataset. Not affiliated with Yelp or the restaurants.</p>
+        </div>
+        <!-- DEMO END -->
+
+        <div class="links">
+          <a class="lbtn primary" href="https://github.com/rcromanmendo/yelp-spark-analysis"><svg aria-hidden="true"><use href="#i-github"/></svg>Code on GitHub</a>
+        </div>
+      </div>
+    </article>
+    <!-- ======================== PROJECT END ======================== -->
+  </main>
+</div>
+
+<!-- Yelp demo: reads data/summaries.json and fills in the DEMO part above -->
+<script>
+(function () {
+  var picker = document.getElementById('restaurant');
+  var el = function (id) { return document.getElementById(id); };
+
+  // Fill the page with one restaurant
+  function show(r) {
+    el('r-name').textContent = r.name;
+    el('r-place').textContent = r.city + ', ' + r.state + ' · ' + r.total_reviews.toLocaleString('en-US') + ' reviews';
+
+    // One bar per star rating. Every chart runs from 0 to 100%, so restaurants can be compared.
+    el('r-stars').replaceChildren.apply(el('r-stars'), [5, 4, 3, 2, 1].map(function (s) {
+      var pct = r.star_pct[s];
+      var row = document.createElement('li');
+      var label = document.createElement('span');
+      var track = document.createElement('span');
+      var bar = document.createElement('span');
+      var value = document.createElement('span');
+      label.textContent = s + (s === 1 ? ' star' : ' stars');
+      track.className = 'track';
+      bar.className = 'bar';
+      bar.style.width = pct + '%';
+      value.className = 'pct';
+      value.textContent = pct.toFixed(1) + '%';
+      track.appendChild(bar);
+      row.append(label, track, value);
+      return row;
+    }));
+
+    // Each summary has two paragraphs: likes first, then complaints
+    var parts = r.summary.split('\n\n');
+    el('r-likes').textContent = parts[0];
+    el('r-complaints').textContent = parts.slice(1).join(' ');
+    el('result').hidden = false;
+  }
+
+  fetch('data/summaries.json')
+    .then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
+    .then(function (list) {
+      list.sort(function (a, b) { return a.name.localeCompare(b.name); });
+      picker.replaceChildren.apply(picker, list.map(function (r, i) {
+        return new Option(r.name + ' (' + r.city + ', ' + r.state + ')', i);
+      }));
+      picker.disabled = false;
+      picker.addEventListener('change', function () { show(list[picker.value]); });
+      show(list[0]);
+    })
+    .catch(function () {
+      picker.replaceChildren(new Option('Not available'));
+      el('load-error').hidden = false;
+    });
+})();
+</script>
+</body>
+</html>
