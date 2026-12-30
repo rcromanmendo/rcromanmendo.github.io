@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,8 +7,8 @@
 <meta name="description" content="Resume of Roberto Roman, data analyst.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Playfair+Display:wght@600&family=Roboto+Slab:wght@400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=10">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,7 +38,8 @@
     </div>
   </aside>
 
-  <main id="main" class="content">
+  <main id="main" class="content sheet">
+    <h1>Resume</h1>
     <div class="head">
       <div>
         <div class="contact">
@@ -52,53 +53,43 @@
 
     <section>
       <h2>Experience</h2>
-      <!-- To add a job: copy one <div class="entry"> block and change the text -->
-      <div class="entry">
-        <div class="when">September 2023 – Present</div>
-        <div>
-          <h3>Data Analyst</h3>
-          <p class="org">National Louis University · Chicago, IL</p>
-        </div>
+      <!-- To add a job: copy one <div class="job"> block and change the text. Each <li> gets its own gray bar. -->
+      <div class="job">
+        <h3><span class="date">Sep 2023 – Present</span> Data Analyst</h3>
+        <p class="place">National Louis University, Chicago, IL</p>
+        <ul>
+          <li>Found that two-thirds of the course schedule repeats from year to year, leading the university to adopt schedule rollover and cut manual rebuilding; designed the matching method in Python (pandas) across 19,000+ course sections and 13 terms.</li>
+          <li>Built the Student Affairs Dashboard in Power BI, using SQL and Power Query to combine data lake and department data into one source that tracks accommodation requests daily and follows event engagement from invite to attendance.</li>
+          <li>Built a Power BI dashboard to monitor new-student orientation participation, which rose from 69% to 88% in two years, while annual persistence for new students rose from 51% to 62%.</li>
+          <li>Built a course readiness report with SQL and Power Query, joining Banner, D2L and Simple Syllabus data to flag missing instructors, zero enrollment and incomplete syllabi, and automated alerts to college leads about course shells still inactive before the term starts.</li>
+        </ul>
       </div>
-      <div class="entry">
-        <div class="when">February 2023 – October 2023</div>
-        <div>
-          <h3>Database Administrator / IT</h3>
-          <p class="org">Cambridge Educational Services · Chicago, IL</p>
-        </div>
+      <div class="job">
+        <h3><span class="date">Feb 2023 – Oct 2023</span> Database Administrator / IT</h3>
+        <p class="place">Cambridge Educational Services, Chicago, IL</p>
+        <ul>
+          <li>Supported the migration of legacy data systems from a custom CRM to Salesforce, enhancing data accuracy, integrity, and reporting efficiency during modernization efforts.</li>
+          <li>Managed student and academic data across the Moodle LMS to ensure clean, accurate records supporting nationwide reporting and compliance needs.</li>
+          <li>Conducted data-driven revenue and performance analyses across K–12 districts using Power BI, delivering insights that informed strategic decisions and improved resource allocation.</li>
+        </ul>
       </div>
     </section>
 
     <section>
       <h2>Education</h2>
-      <div class="entry">
-        <div class="when">In progress</div>
-        <div>
-          <h3>Master of Applied Data Science</h3>
-          <p class="org">University of Michigan, School of Information</p>
-          <p>Studying part time while working full time.</p>
-        </div>
+      <div class="job">
+        <h3><span class="date">Expected Spring 2028</span> University of Michigan, School of Information, Ann Arbor, MI</h3>
+        <p class="place">Master of Applied Data Science</p>
+        <ul>
+          <li>Studying part time while working full time.</li>
+        </ul>
       </div>
-      <div class="entry">
-        <div class="when">June 2023</div>
-        <div>
-          <h3>Bachelor of Science, Computer Sciences and Information Systems</h3>
-          <p class="org">National Louis University · Chicago, IL</p>
-        </div>
+      <div class="job">
+        <h3><span class="date">June 2023</span> National Louis University, Chicago, IL</h3>
+        <p class="place">Bachelor of Science, Computer Sciences and Information Systems</p>
       </div>
     </section>
 
-    <section>
-      <h2>Skills</h2>
-      <dl class="skills">
-        <dt>Languages</dt><dd>Python, SQL</dd>
-        <dt>Data analysis</dt><dd>pandas, NumPy</dd>
-        <dt>Big data</dt><dd>Spark</dd>
-        <dt>Machine learning</dt><dd>scikit-learn</dd>
-        <dt>Visualization and reporting</dt><dd>Matplotlib, Power BI</dd>
-        <dt>Tools</dt><dd>Git</dd>
-      </dl>
-    </section>
   </main>
 </div>
 
